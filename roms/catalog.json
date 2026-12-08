@@ -1,0 +1,18 @@
+{
+  "about": "Every system NestBox can download, with sizes and SHA-256. The app's copy is app/src/main/java/app/nestbox/vm/Catalog.kt. scripts/rom/mirror_roms.py copies the files to this repository's 'roms' release, which the app falls back to.",
+  "roms": [
+    {
+      "id": "a13gapps",
+      "engine": "modern",
+      "name": "Android 13 + Google",
+      "sdk": 33,
+      "kind": "vrom",
+      "system": {
+        "url": "https://github.com/yoro1836/wayondroid/releases/download/rom-GAPPS/waydroid-lineage20-gapps.vrom",
+        "bytes": 1157079790,
+        "sha256": "2c5fed8e18a9c8b5857c12bc4f0b564a7501df1ba02163c7cd052bbe6a48cc57",
+        "mirror": "a13gapps-system.vrom"
+      }
+    }
+  ]
+}
